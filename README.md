@@ -148,6 +148,7 @@
 | [0040-combination-sum-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0089-gray-code) |
 | [0093-restore-ip-addresses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0093-restore-ip-addresses) |
@@ -273,6 +274,7 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0052-n-queens-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
