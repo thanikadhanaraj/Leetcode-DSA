@@ -61,6 +61,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0455-assign-cookies) |
 | [0493-reverse-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0493-reverse-pairs) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0643-maximum-average-subarray-i](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0860-lemonade-change](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0860-lemonade-change) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -88,6 +89,7 @@
 | [0283-move-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0455-assign-cookies) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
@@ -101,6 +103,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0455-assign-cookies) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -147,6 +150,7 @@
 | [0219-contains-duplicate-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -242,6 +246,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0493-reverse-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0493-reverse-pairs) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Divide and Conquer
 |  |
