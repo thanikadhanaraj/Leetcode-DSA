@@ -69,6 +69,7 @@
 | [0860-lemonade-change](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0860-lemonade-change) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -163,6 +164,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2367-number-of-arithmetic-triplets](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2367-number-of-arithmetic-triplets) |
@@ -363,6 +365,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0169-majority-element) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 ## Boyer–Moore Majority Vote Algorithm
