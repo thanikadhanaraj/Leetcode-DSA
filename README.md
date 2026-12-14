@@ -15,6 +15,7 @@
 | [0204-count-primes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0204-count-primes) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [3024-type-of-triangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3024-type-of-triangle) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Recursion
 |  |
 | ------- |
@@ -74,6 +75,7 @@
 | [2465-number-of-distinct-averages](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3024-type-of-triangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3024-type-of-triangle) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Two Pointers
 |  |
 | ------- |
@@ -158,6 +160,7 @@
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Enumeration
 |  |
 | ------- |
