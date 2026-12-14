@@ -69,6 +69,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0643-maximum-average-subarray-i](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0860-lemonade-change](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0860-lemonade-change) |
+| [0977-squares-of-a-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -102,6 +103,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0455-assign-cookies) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2367-number-of-arithmetic-triplets](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -120,6 +122,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0455-assign-cookies) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
