@@ -1,5 +1,5 @@
 class Solution:
-    def search(self, nums, target):
+    def search(self, nums: List[int], target: int) -> bool:
         left = 0
         right = len(nums) - 1
 
@@ -9,7 +9,7 @@ class Solution:
             if nums[mid] == target:
                 return True
 
-            # Duplicates
+            # Duplicates make it impossible to identify the sorted half
             if nums[left] == nums[mid] == nums[right]:
                 left += 1
                 right -= 1
