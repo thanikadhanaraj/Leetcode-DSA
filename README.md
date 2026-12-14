@@ -13,6 +13,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0204-count-primes) |
+| [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [3024-type-of-triangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3024-type-of-triangle) |
 ## Recursion
 |  |
@@ -62,6 +63,7 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [3024-type-of-triangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3024-type-of-triangle) |
 ## Two Pointers
@@ -129,6 +131,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0217-contains-duplicate](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0217-contains-duplicate) |
+| [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 ## Enumeration
 |  |
 | ------- |
@@ -311,4 +314,8 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0054-spiral-matrix) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
