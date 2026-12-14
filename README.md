@@ -72,6 +72,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0643-maximum-average-subarray-i](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0860-lemonade-change](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0860-lemonade-change) |
+| [0896-monotonic-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
