@@ -86,6 +86,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
+| [2540-minimum-common-value](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2540-minimum-common-value) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
 | [3024-type-of-triangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3024-type-of-triangle) |
@@ -114,6 +115,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
+| [2540-minimum-common-value](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2540-minimum-common-value) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
 |  |
@@ -186,6 +188,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2465-number-of-distinct-averages](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
+| [2540-minimum-common-value](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2540-minimum-common-value) |
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 ## Enumeration
@@ -288,6 +291,7 @@
 | [0493-reverse-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0493-reverse-pairs) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2540-minimum-common-value](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2540-minimum-common-value) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Divide and Conquer
 |  |
