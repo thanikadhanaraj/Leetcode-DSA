@@ -89,6 +89,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
+| [1528-shuffle-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1528-shuffle-string) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -173,6 +174,7 @@
 | [0097-interleaving-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0125-valid-palindrome) |
 | [0132-palindrome-partitioning-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0132-palindrome-partitioning-ii) |
+| [1528-shuffle-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1528-shuffle-string) |
 ## Dynamic Programming
 |  |
 | ------- |
