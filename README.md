@@ -119,6 +119,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0125-valid-palindrome) |
+| [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0283-move-zeroes) |
@@ -143,6 +144,7 @@
 | [0075-sort-colors](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -285,6 +287,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0146-lru-cache](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
 ## Sliding Window
 |  |
 | ------- |
@@ -339,6 +342,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0169-majority-element) |
 | [0493-reverse-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0493-reverse-pairs) |
 ## Stack
@@ -360,6 +364,7 @@
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
