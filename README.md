@@ -9,6 +9,7 @@
 | [0050-powx-n](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0089-gray-code) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0166-fraction-to-recurring-decimal) |
@@ -197,6 +198,7 @@
 | [0044-wildcard-matching](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0072-edit-distance) |
 | [0095-unique-binary-search-trees-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0097-interleaving-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0097-interleaving-string) |
@@ -487,4 +489,8 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0164-maximum-gap) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
