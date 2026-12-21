@@ -27,6 +27,7 @@
 | [0044-wildcard-matching](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0060-permutation-sequence) |
+| [0143-reorder-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0143-reorder-list) |
 ## Array
 |  |
 | ------- |
@@ -123,6 +124,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0125-valid-palindrome) |
+| [0143-reorder-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
 | [0165-compare-version-numbers](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -299,6 +301,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0143-reorder-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
@@ -362,6 +365,7 @@
 ## Stack
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0143-reorder-list) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0155-min-stack) |
