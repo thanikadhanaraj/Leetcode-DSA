@@ -114,6 +114,7 @@
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
 | [3024-type-of-triangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3024-type-of-triangle) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -215,6 +216,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0132-palindrome-partitioning-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0152-maximum-product-subarray](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
