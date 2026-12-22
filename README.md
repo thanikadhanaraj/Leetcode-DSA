@@ -172,6 +172,7 @@
 | [2465-number-of-distinct-averages](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3024-type-of-triangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3024-type-of-triangle) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Polygons
 |  |
 | ------- |
@@ -198,6 +199,7 @@
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -243,6 +245,7 @@
 | [2956-find-common-elements-between-two-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -332,6 +335,7 @@
 | [0455-assign-cookies](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0860-lemonade-change) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
@@ -476,6 +480,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
