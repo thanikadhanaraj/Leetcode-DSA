@@ -101,6 +101,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1800-maximum-ascending-subarray-sum) |
+| [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -295,6 +296,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
 | ------- |
@@ -302,6 +304,7 @@
 | [0054-spiral-matrix](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0079-word-search) |
+| [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## Linked List
 |  |
@@ -453,6 +456,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Bubble Sort
 |  |
 | ------- |
