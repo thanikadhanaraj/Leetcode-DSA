@@ -216,6 +216,7 @@
 | [0097-interleaving-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0097-interleaving-string) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0132-palindrome-partitioning-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0152-maximum-product-subarray](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -296,6 +297,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
@@ -425,6 +427,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Search Tree
 |  |
@@ -449,6 +452,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 ## Breadth-First Search
 |  |
@@ -518,4 +522,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0070-climbing-stairs) |
+## DP on Trees
+|  |
+| ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 <!---LeetCode Topics End-->
