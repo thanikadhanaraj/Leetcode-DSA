@@ -193,6 +193,7 @@
 | [0093-restore-ip-addresses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 | [0132-palindrome-partitioning-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0165-compare-version-numbers](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0165-compare-version-numbers) |
 | [0166-fraction-to-recurring-decimal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0166-fraction-to-recurring-decimal) |
@@ -228,6 +229,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0146-lru-cache](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0166-fraction-to-recurring-decimal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0166-fraction-to-recurring-decimal) |
@@ -287,6 +289,7 @@
 | [0089-gray-code](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0089-gray-code) |
 | [0093-restore-ip-addresses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
+| [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -461,6 +464,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Bubble Sort
@@ -526,4 +530,8 @@
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 <!---LeetCode Topics End-->
