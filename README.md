@@ -63,6 +63,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0128-longest-consecutive-sequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -230,6 +231,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0146-lru-cache](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0166-fraction-to-recurring-decimal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0166-fraction-to-recurring-decimal) |
@@ -534,4 +536,8 @@
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
