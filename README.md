@@ -133,6 +133,7 @@
 | [0125-valid-palindrome](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0189-rotate-array) |
@@ -234,6 +235,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0146-lru-cache](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0146-lru-cache) |
+| [0160-intersection-of-two-linked-lists](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0166-fraction-to-recurring-decimal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0169-majority-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0217-contains-duplicate) |
@@ -327,6 +329,7 @@
 | [0146-lru-cache](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0148-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 ## Sliding Window
 |  |
 | ------- |
