@@ -73,6 +73,7 @@
 | [0164-maximum-gap](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0169-majority-element) |
+| [0174-dungeon-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0217-contains-duplicate) |
@@ -223,6 +224,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0132-palindrome-partitioning-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0152-maximum-product-subarray](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
+| [0174-dungeon-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0174-dungeon-game) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -316,6 +318,7 @@
 | [0054-spiral-matrix](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0079-word-search) |
+| [0174-dungeon-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0174-dungeon-game) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## Linked List
