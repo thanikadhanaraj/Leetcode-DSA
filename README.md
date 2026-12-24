@@ -306,6 +306,7 @@
 | [0100-same-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
@@ -440,6 +441,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
@@ -467,6 +469,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
@@ -477,6 +480,7 @@
 | [0100-same-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
