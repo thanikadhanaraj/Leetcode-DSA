@@ -57,6 +57,7 @@
 | [0079-word-search](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0085-maximal-rectangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -217,6 +218,7 @@
 | [0063-unique-paths-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0072-edit-distance) |
+| [0085-maximal-rectangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0085-maximal-rectangle) |
 | [0095-unique-binary-search-trees-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0097-interleaving-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0097-interleaving-string) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -319,6 +321,7 @@
 | [0054-spiral-matrix](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0174-dungeon-game) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
@@ -397,6 +400,7 @@
 ## Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0143-reorder-list) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -561,4 +565,8 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0085-maximal-rectangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0085-maximal-rectangle) |
 <!---LeetCode Topics End-->
