@@ -142,6 +142,7 @@
 | [0189-rotate-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0455-assign-cookies) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -207,6 +208,7 @@
 | [0171-excel-sheet-column-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [1528-shuffle-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1528-shuffle-string) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
