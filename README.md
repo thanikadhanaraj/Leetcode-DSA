@@ -204,6 +204,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0171-excel-sheet-column-number) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1528-shuffle-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1528-shuffle-string) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -315,6 +316,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -457,6 +459,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -487,6 +490,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -498,6 +502,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Bubble Sort
 |  |
@@ -539,6 +544,7 @@
 | [0146-lru-cache](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Doubly-Linked List
 |  |
 | ------- |
