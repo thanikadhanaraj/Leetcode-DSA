@@ -1,24 +1,18 @@
 class Solution:
     def myPow(self, x: float, n: int) -> float:
-        # Base case
+        if x == 0:
+            return 0.0
         if n == 0:
             return 1.0
+
+        res = 1.0
+        power = abs(n)
+
+        while power > 0:
+            if power & 1:
+                res *= x
+            x *= x
+            power >>= 1
         
-        # Handle negative exponent
-        if n < 0:
-            x = 1 / x
-            n = -n
-        
-        result = 1.0
-        current_product = x
-        
-        while n > 0:
-            # If n is odd, multiply the current product into the result
-            if n % 2 == 1:
-                result *= current_product
-            
-            # Square the base and halve the power
-            current_product *= current_product
-            n //= 2
-            
-        return result
+
+        return res if n > 0 else 1.0 / res
