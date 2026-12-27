@@ -86,6 +86,7 @@
 | [0347-top-k-frequent-elements](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0354-russian-doll-envelopes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0354-russian-doll-envelopes) |
+| [0416-partition-equal-subset-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -241,6 +242,7 @@
 | [0152-maximum-product-subarray](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0174-dungeon-game) |
 | [0354-russian-doll-envelopes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0354-russian-doll-envelopes) |
+| [0416-partition-equal-subset-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0509-fibonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1137-n-th-tribonacci-number) |
@@ -636,4 +638,12 @@
 |  |
 | ------- |
 | [0354-russian-doll-envelopes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0354-russian-doll-envelopes) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
