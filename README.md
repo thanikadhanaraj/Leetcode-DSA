@@ -18,6 +18,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0204-count-primes) |
+| [0390-elimination-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
@@ -34,6 +35,7 @@
 | [0050-powx-n](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0143-reorder-list) |
+| [0390-elimination-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Array
