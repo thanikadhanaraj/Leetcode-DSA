@@ -20,6 +20,7 @@
 | [0204-count-primes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0204-count-primes) |
 | [0390-elimination-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0509-fibonacci-number) |
+| [1006-clumsy-factorial](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1006-clumsy-factorial) |
 | [1137-n-th-tribonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -445,6 +446,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [1006-clumsy-factorial](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1006-clumsy-factorial) |
 ## Manacher
 |  |
 | ------- |
@@ -565,6 +567,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0054-spiral-matrix) |
+| [1006-clumsy-factorial](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1006-clumsy-factorial) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Counting
 |  |
