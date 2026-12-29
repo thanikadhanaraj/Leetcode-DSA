@@ -89,6 +89,7 @@
 | [0219-contains-duplicate-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0354-russian-doll-envelopes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0354-russian-doll-envelopes) |
@@ -363,6 +364,7 @@
 | [0079-word-search](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0174-dungeon-game) |
+| [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## Linked List
@@ -391,6 +393,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -600,6 +603,7 @@
 | [0155-min-stack](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0352-data-stream-as-disjoint-intervals) |
 ## Doubly-Linked List
 |  |
