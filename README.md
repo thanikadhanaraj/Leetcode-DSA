@@ -228,6 +228,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0299-bulls-and-cows](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0299-bulls-and-cows) |
 | [0301-remove-invalid-parentheses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0306-additive-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0306-additive-number) |
 | [0344-reverse-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [1528-shuffle-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1528-shuffle-string) |
@@ -336,6 +337,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0306-additive-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0306-additive-number) |
 ## Depth-First Search
 |  |
 | ------- |
