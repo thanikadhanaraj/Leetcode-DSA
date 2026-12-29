@@ -356,6 +356,7 @@
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0145-binary-tree-postorder-traversal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0310-minimum-height-trees](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -559,6 +560,7 @@
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0310-minimum-height-trees](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Bubble Sort
 |  |
@@ -578,6 +580,7 @@
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
+| [0310-minimum-height-trees](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 ## Simulation
 |  |
 | ------- |
@@ -680,4 +683,8 @@
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Topological Sort
+|  |
+| ------- |
+| [0310-minimum-height-trees](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 <!---LeetCode Topics End-->
