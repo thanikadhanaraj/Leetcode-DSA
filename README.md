@@ -88,6 +88,7 @@
 | [0217-contains-duplicate](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0283-move-zeroes) |
+| [0300-longest-increasing-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0354-russian-doll-envelopes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0354-russian-doll-envelopes) |
@@ -250,6 +251,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0132-palindrome-partitioning-ii) |
 | [0152-maximum-product-subarray](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0174-dungeon-game) |
+| [0300-longest-increasing-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0354-russian-doll-envelopes) |
 | [0416-partition-equal-subset-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
@@ -418,6 +420,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0300-longest-increasing-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0354-russian-doll-envelopes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0354-russian-doll-envelopes) |
@@ -654,6 +657,7 @@
 ## Longest Increasing Subsequence
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0354-russian-doll-envelopes) |
 ## Knapsack Problem
 |  |
