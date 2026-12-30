@@ -20,6 +20,7 @@
 | [0204-count-primes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0204-count-primes) |
 | [0390-elimination-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0509-fibonacci-number) |
+| [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 | [1006-clumsy-factorial](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1006-clumsy-factorial) |
 | [1137-n-th-tribonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
@@ -107,6 +108,7 @@
 | [0905-sort-array-by-parity](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 | [0997-find-the-town-judge](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0997-find-the-town-judge) |
 | [0999-available-captures-for-rook](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0999-available-captures-for-rook) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1000-minimum-cost-to-merge-stones) |
@@ -263,6 +265,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0509-fibonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0509-fibonacci-number) |
+| [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1137-n-th-tribonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1137-n-th-tribonacci-number) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -290,6 +293,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 | [0997-find-the-town-judge](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0997-find-the-town-judge) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -343,6 +347,7 @@
 | [0126-word-ladder-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0126-word-ladder-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0306-additive-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0306-additive-number) |
+| [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -584,6 +589,7 @@
 | ------- |
 | [0089-gray-code](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0136-single-number) |
+| [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 ## Graph Theory
 |  |
 | ------- |
@@ -697,4 +703,8 @@
 |  |
 | ------- |
 | [0310-minimum-height-trees](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
+## Bitmask
+|  |
+| ------- |
+| [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 <!---LeetCode Topics End-->
