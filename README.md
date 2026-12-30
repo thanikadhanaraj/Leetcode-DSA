@@ -108,6 +108,7 @@
 | [0905-sort-array-by-parity](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 | [0997-find-the-town-judge](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0997-find-the-town-judge) |
 | [0999-available-captures-for-rook](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0999-available-captures-for-rook) |
@@ -402,12 +403,14 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -589,6 +592,7 @@
 | ------- |
 | [0089-gray-code](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0136-single-number) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 ## Graph Theory
 |  |
@@ -698,6 +702,7 @@
 ## Queue
 |  |
 | ------- |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Topological Sort
 |  |
@@ -707,4 +712,8 @@
 |  |
 | ------- |
 | [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 <!---LeetCode Topics End-->
