@@ -107,6 +107,7 @@
 | [0905-sort-array-by-parity](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [0997-find-the-town-judge](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0997-find-the-town-judge) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1007-minimum-domino-rotations-for-equal-row](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1007-minimum-domino-rotations-for-equal-row) |
@@ -288,6 +289,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0997-find-the-town-judge](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0997-find-the-town-judge) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1512-number-of-good-pairs) |
@@ -583,6 +585,7 @@
 | ------- |
 | [0133-clone-graph](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0133-clone-graph) |
 | [0310-minimum-height-trees](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
+| [0997-find-the-town-judge](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0997-find-the-town-judge) |
 ## Simulation
 |  |
 | ------- |
