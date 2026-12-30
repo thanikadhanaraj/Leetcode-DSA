@@ -516,6 +516,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0450-delete-node-in-a-bst) |
+| [0998-maximum-binary-tree-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0998-maximum-binary-tree-ii) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -550,6 +551,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0450-delete-node-in-a-bst) |
+| [0998-maximum-binary-tree-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0998-maximum-binary-tree-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
