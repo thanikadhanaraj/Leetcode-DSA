@@ -108,6 +108,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0997-find-the-town-judge](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0997-find-the-town-judge) |
+| [0999-available-captures-for-rook](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0999-available-captures-for-rook) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1007-minimum-domino-rotations-for-equal-row](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1007-minimum-domino-rotations-for-equal-row) |
@@ -372,6 +373,7 @@
 | [0085-maximal-rectangle](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0174-dungeon-game) |
 | [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
+| [0999-available-captures-for-rook](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0999-available-captures-for-rook) |
 | [1992-find-all-groups-of-farmland](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2965-find-missing-and-repeated-values](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2965-find-missing-and-repeated-values) |
 ## Linked List
@@ -592,6 +594,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0054-spiral-matrix) |
+| [0999-available-captures-for-rook](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0999-available-captures-for-rook) |
 | [1006-clumsy-factorial](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1006-clumsy-factorial) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Counting
