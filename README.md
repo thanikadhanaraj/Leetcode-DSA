@@ -235,6 +235,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0166-fraction-to-recurring-decimal) |
 | [0168-excel-sheet-column-title](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0171-excel-sheet-column-number) |
+| [0290-word-pattern](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0290-word-pattern) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0299-bulls-and-cows](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0299-bulls-and-cows) |
 | [0301-remove-invalid-parentheses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0301-remove-invalid-parentheses) |
@@ -291,6 +292,7 @@
 | [0169-majority-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
+| [0290-word-pattern](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
