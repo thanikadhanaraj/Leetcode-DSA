@@ -90,6 +90,7 @@
 | [0219-contains-duplicate-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0283-move-zeroes) |
 | [0284-peeking-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0284-peeking-iterator) |
+| [0287-find-the-duplicate-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0312-burst-balloons](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0312-burst-balloons) |
@@ -165,6 +166,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -443,6 +445,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0352-data-stream-as-disjoint-intervals) |
@@ -593,6 +596,7 @@
 | ------- |
 | [0089-gray-code](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0136-single-number) |
+| [0287-find-the-duplicate-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
 ## Graph Theory
@@ -649,6 +653,7 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0164-maximum-gap) |
+| [0287-find-the-duplicate-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Memoization
 |  |
 | ------- |
@@ -719,4 +724,8 @@
 |  |
 | ------- |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
