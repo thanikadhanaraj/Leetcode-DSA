@@ -89,6 +89,7 @@
 | [0217-contains-duplicate](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0283-move-zeroes) |
+| [0284-peeking-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0284-peeking-iterator) |
 | [0300-longest-increasing-subsequence](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0312-burst-balloons](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0312-burst-balloons) |
@@ -627,6 +628,7 @@
 | [0146-lru-cache](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0284-peeking-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0284-peeking-iterator) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0304-range-sum-query-2d-immutable](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0352-data-stream-as-disjoint-intervals) |
@@ -670,6 +672,7 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
+| [0284-peeking-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0284-peeking-iterator) |
 ## Monotonic Stack
 |  |
 | ------- |
