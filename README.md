@@ -18,6 +18,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0204-count-primes) |
+| [0292-nim-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0292-nim-game) |
 | [0390-elimination-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0390-elimination-game) |
 | [0509-fibonacci-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0509-fibonacci-number) |
 | [0996-number-of-squareful-arrays](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0996-number-of-squareful-arrays) |
@@ -733,4 +734,24 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0287-find-the-duplicate-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
