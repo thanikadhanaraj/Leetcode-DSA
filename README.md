@@ -243,6 +243,7 @@
 | [0306-additive-number](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0306-additive-number) |
 | [0344-reverse-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [1021-remove-outermost-parentheses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1528-shuffle-string](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1528-shuffle-string) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -485,6 +486,7 @@
 | [0155-min-stack](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0173-binary-search-tree-iterator) |
 | [1006-clumsy-factorial](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1006-clumsy-factorial) |
+| [1021-remove-outermost-parentheses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Manacher
 |  |
 | ------- |
@@ -754,4 +756,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/0292-nim-game) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/thanikadhanaraj/Leetcode-DSA/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
